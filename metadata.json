@@ -1,0 +1,6 @@
+{
+  "name": "Social Media App",
+  "description": "A high-fidelity social network featuring profiles, dynamic feeds, comments, likes, tags, follows, a trending page, notifications, and AI-powered context helpers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
